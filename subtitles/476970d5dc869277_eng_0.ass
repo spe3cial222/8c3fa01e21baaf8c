@@ -1,0 +1,487 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:04.31,0:00:06.93,Default,,0,0,0,,{\b1}[ZATHARIN] What a pleasure\Nto be at your presence.{\b0}
+Dialogue: 1,0:00:07.31,0:00:09.73,Default,,0,0,0,,{\b1}I take it you're in the market\Nfor some rare slaves,{\b0}
+Dialogue: 1,0:00:09.77,0:00:11.23,Default,,0,0,0,,{\b1}Miss Vandimion?{\b0}
+Dialogue: 1,0:00:12.73,0:00:14.94,Default,,0,0,0,,{\b1}While I recognise your desire\Nto buy a slave{\b0}
+Dialogue: 1,0:00:14.98,0:00:17.61,Default,,0,0,0,,{\b1}is strong enough to go\Nbehind your parents' backs,{\b0}
+Dialogue: 1,0:00:17.65,0:00:19.90,Default,,0,0,0,,{\b1}I must say,\Nit is beneath the dignity{\b0}
+Dialogue: 1,0:00:19.95,0:00:23.62,Default,,0,0,0,,{\b1}of a noble lady to associate\Nwith a reprobate like Junk.{\b0}
+Dialogue: 1,0:00:24.03,0:00:26.16,Default,,0,0,0,,{\b1}Yes, but I'm afraid\NI've run out of options.{\b0}
+Dialogue: 1,0:00:26.20,0:00:28.75,Default,,0,0,0,,{\b1}What sort of relationship\Ndo you have with Junk?{\b0}
+Dialogue: 1,0:00:28.79,0:00:30.33,Default,,0,0,0,,{\b1}I hope I'm not out of line.{\b0}
+Dialogue: 1,0:00:30.71,0:00:33.92,Default,,0,0,0,,{\b1}Not at all. But there isn't much\Nto speak of.{\b0}
+Dialogue: 1,0:00:33.96,0:00:35.17,Default,,0,0,0,,{\b1}We have a simple contract{\b0}
+Dialogue: 1,0:00:35.21,0:00:36.92,Default,,0,0,0,,{\b1}that states\Nif he finds a vagrant{\b0}
+Dialogue: 1,0:00:36.96,0:00:40.30,Default,,0,0,0,,{\b1}of a rare breed in the slums,\Nhe must bring them to me.{\b0}
+Dialogue: 1,0:00:40.89,0:00:42.85,Default,,0,0,0,,{\b1}Define "rare."{\b0}
+Dialogue: 1,0:00:42.89,0:00:44.72,Default,,0,0,0,,{\b1}Well, elves, for example.{\b0}
+Dialogue: 1,0:00:44.76,0:00:48.31,Default,,0,0,0,,{\b1}And dwarves.\NThere are avians and demons.{\b0}
+Dialogue: 1,0:00:49.14,0:00:50.64,Default,,0,0,0,,{\b1}Him, too.{\b0}
+Dialogue: 1,0:00:51.02,0:00:53.98,Default,,0,0,0,,{\b1}Your beastkin there\Nis a fine piece of merchandise.{\b0}
+Dialogue: 1,0:00:54.02,0:00:55.90,Default,,0,0,0,,{\b1}He'll fly off the shelf\Nwith haste.{\b0}
+Dialogue: 1,0:00:56.27,0:00:59.19,Default,,0,0,0,,{\b1}If I may ask, how did you know\Nhe was a beastkin?{\b0}
+Dialogue: 1,0:00:59.24,0:01:02.07,Default,,0,0,0,,{\b1}[ZATHARIN] I could tell\Nby his appearance, obviously!{\b0}
+Dialogue: 1,0:01:02.36,0:01:04.57,Default,,0,0,0,,{\b1}And I expect a patron\Nwho buys a slave{\b0}
+Dialogue: 1,0:01:04.62,0:01:06.83,Default,,0,0,0,,{\b1}from me directly\Nto bring a rare product{\b0}
+Dialogue: 1,0:01:06.87,0:01:08.08,Default,,0,0,0,,{\b1}of their own.{\b0}
+Dialogue: 1,0:01:08.12,0:01:10.00,Default,,0,0,0,,{\b1}A demonstration\Nof business acumen{\b0}
+Dialogue: 1,0:01:10.04,0:01:11.20,Default,,0,0,0,,{\b1}for traders like us.{\b0}
+Dialogue: 1,0:01:11.50,0:01:13.25,Default,,0,0,0,,{\b1}But with a prize piece\Nlike this,{\b0}
+Dialogue: 1,0:01:13.29,0:01:16.71,Default,,0,0,0,,{\b1}I think you're just showing off.\N[laughs]{\b0}
+Dialogue: 1,0:01:21.80,0:01:23.13,Default,,0,0,0,,{\b1}[Scarlet sighs]{\b0}
+Dialogue: 1,0:01:23.59,0:01:25.01,Default,,0,0,0,,{\b1}Don't do it.{\b0}
+Dialogue: 1,0:01:27.31,0:01:30.18,Default,,0,0,0,,{\b1}Now, Miss. What sort\Nof slave did you have in mind?{\b0}
+Dialogue: 1,0:01:30.23,0:01:32.27,Default,,0,0,0,,{\b1}I'm not here to make a purchase.{\b0}
+Dialogue: 1,0:01:32.31,0:01:34.15,Default,,0,0,0,,{\b1}Rumor has it\Nthere's a slave auction{\b0}
+Dialogue: 1,0:01:34.19,0:01:35.61,Default,,0,0,0,,{\b1}to be held in the capital.{\b0}
+Dialogue: 1,0:01:35.98,0:01:38.15,Default,,0,0,0,,{\b1}I'm here\Nbecause I wish to attend.{\b0}
+Dialogue: 1,0:01:39.11,0:01:41.61,Default,,0,0,0,,{\b1}Oh, I see. Hmm.{\b0}
+Dialogue: 1,0:01:42.15,0:01:44.49,Default,,0,0,0,,{\b1}There is a review process\Nyou must undergo{\b0}
+Dialogue: 1,0:01:44.53,0:01:46.82,Default,,0,0,0,,{\b1}before receiving an invitation\Nto the auction.{\b0}
+Dialogue: 1,0:01:46.87,0:01:48.74,Default,,0,0,0,,{\b1}You'll need to reveal\Nyour identity{\b0}
+Dialogue: 1,0:01:48.79,0:01:51.12,Default,,0,0,0,,{\b1}and purchase\Nat least six slaves.{\b0}
+Dialogue: 1,0:01:51.16,0:01:53.71,Default,,0,0,0,,{\b1}If all goes well, it generally\Ntakes about six months{\b0}
+Dialogue: 1,0:01:53.75,0:01:55.00,Default,,0,0,0,,{\b1}to gain approval.{\b0}
+Dialogue: 1,0:01:55.37,0:01:57.88,Default,,0,0,0,,{\b1}I'm willing to pay\Nwhatever it takes to proceed.{\b0}
+Dialogue: 1,0:01:58.04,0:02:00.34,Default,,0,0,0,,{\b1}Please. I've no need for money!{\b0}
+Dialogue: 1,0:02:01.09,0:02:03.93,Default,,0,0,0,,{\b1}Although you do have something\Nelse I desire.{\b0}
+Dialogue: 1,0:02:04.34,0:02:07.47,Default,,0,0,0,,{\b1}If you'd be willing to part\Nwith this magnificent beastkin,{\b0}
+Dialogue: 1,0:02:07.51,0:02:10.22,Default,,0,0,0,,{\b1}perhaps we\Ncould both get what we want.{\b0}
+Dialogue: 1,0:02:10.26,0:02:12.98,Default,,0,0,0,,{\b1}If I arrived at the auction\Nwith the beautiful daughter{\b0}
+Dialogue: 1,0:02:13.02,0:02:14.35,Default,,0,0,0,,{\b1}of a distant relative,{\b0}
+Dialogue: 1,0:02:14.39,0:02:16.56,Default,,0,0,0,,{\b1}none of the attendees\Nwould bat an eye!{\b0}
+Dialogue: 1,0:02:16.60,0:02:18.57,Default,,0,0,0,,{\b1}[♪ tense music playing]{\b0}
+Dialogue: 1,0:02:21.78,0:02:22.78,Default,,0,0,0,,{\b1}My!{\b0}
+Dialogue: 1,0:02:23.28,0:02:25.91,Default,,0,0,0,,{\b1}That's all it takes\Nto expedite this process?{\b0}
+Dialogue: 1,0:02:25.95,0:02:27.70,Default,,0,0,0,,{\b1}[ZATHARIN] Hmm.{\b0}
+Dialogue: 1,0:02:28.16,0:02:30.79,Default,,0,0,0,,{\b1}Then I shall gladly\Naccept your offer.{\b0}
+Dialogue: 1,0:02:32.41,0:02:34.50,Default,,0,0,0,,{\b1}[♪ opening theme song playing]{\b0}
+Dialogue: 1,0:04:08.22,0:04:10.76,Default,,0,0,0,,{\b1}[SCARLET] Here. Right\Nin the heart of our city.{\b0}
+Dialogue: 1,0:04:10.80,0:04:11.89,Default,,0,0,0,,{\b1}A place called home{\b0}
+Dialogue: 1,0:04:12.26,0:04:15.06,Default,,0,0,0,,{\b1}by important palace officials\Nand nobility alike.{\b0}
+Dialogue: 1,0:04:15.10,0:04:17.43,Default,,0,0,0,,{\b1}Slaves are being\Nbought and sold{\b0}
+Dialogue: 1,0:04:17.47,0:04:19.35,Default,,0,0,0,,{\b1}with no regard for the laws\Nof the kingdom{\b0}
+Dialogue: 1,0:04:19.39,0:04:21.61,Default,,0,0,0,,{\b1}that these swine\Nclaim to protect.{\b0}
+Dialogue: 1,0:04:21.65,0:04:23.23,Default,,0,0,0,,{\b1}[metal screeches and thuds]{\b0}
+Dialogue: 1,0:04:26.40,0:04:28.28,Default,,0,0,0,,{\b1}That went just as planned.{\b0}
+Dialogue: 1,0:04:28.32,0:04:30.86,Default,,0,0,0,,{\b1}Splendid. You weren't wrong.{\b0}
+Dialogue: 1,0:04:30.91,0:04:33.78,Default,,0,0,0,,{\b1}Lord Zatharin did exactly\Nas you predicted.{\b0}
+Dialogue: 1,0:04:33.82,0:04:36.16,Default,,0,0,0,,{\b1}Yes, but I was still shocked.{\b0}
+Dialogue: 1,0:04:36.33,0:04:37.41,Default,,0,0,0,,{\b1}[SCARLET] Hmm?{\b0}
+Dialogue: 1,0:04:37.45,0:04:38.96,Default,,0,0,0,,{\b1}You got\Nthrough the entire conversation{\b0}
+Dialogue: 1,0:04:39.00,0:04:40.37,Default,,0,0,0,,{\b1}without punching anyone.{\b0}
+Dialogue: 1,0:04:42.25,0:04:44.54,Default,,0,0,0,,{\b1}A joke! It was a joke!{\b0}
+Dialogue: 1,0:04:45.71,0:04:48.17,Default,,0,0,0,,{\b1}The auction is only three nights\Nfrom now.{\b0}
+Dialogue: 1,0:04:48.63,0:04:51.01,Default,,0,0,0,,{\b1}Are you quite certain\Nof your decision?{\b0}
+Dialogue: 1,0:04:51.05,0:04:52.84,Default,,0,0,0,,{\b1}If they brand you\Nwith a new slave crest,{\b0}
+Dialogue: 1,0:04:52.89,0:04:54.43,Default,,0,0,0,,{\b1}I can remove it\Nafter the auction.{\b0}
+Dialogue: 1,0:04:54.47,0:04:57.31,Default,,0,0,0,,{\b1}But you will be on your own\Nuntil then.{\b0}
+Dialogue: 1,0:04:57.93,0:05:01.27,Default,,0,0,0,,{\b1}I wouldn't worry about it.\NHe's putting me up for auction.{\b0}
+Dialogue: 1,0:05:01.64,0:05:04.65,Default,,0,0,0,,{\b1}I don't think he'd let anyone\Nhurt me before I was sold.{\b0}
+Dialogue: 1,0:05:05.31,0:05:08.32,Default,,0,0,0,,{\b1}Safe or not, I agreed to do this\Nfor the mission's sake.{\b0}
+Dialogue: 1,0:05:08.36,0:05:11.61,Default,,0,0,0,,{\b1}And I also want to redeem myself\Nfor trying to kill you.{\b0}
+Dialogue: 1,0:05:12.70,0:05:14.12,Default,,0,0,0,,{\b1}[yawns]{\b0}
+Dialogue: 1,0:05:15.87,0:05:17.03,Default,,0,0,0,,{\b1}I'm tired.{\b0}
+Dialogue: 1,0:05:17.08,0:05:18.79,Default,,0,0,0,,{\b1}[SCARLET] Beastkin\Nare typically nocturnal,{\b0}
+Dialogue: 1,0:05:18.83,0:05:20.83,Default,,0,0,0,,{\b1}-are they not?\N-[NANAKA] Yeah.{\b0}
+Dialogue: 1,0:05:21.83,0:05:23.37,Default,,0,0,0,,{\b1}[breathes shakily]{\b0}
+Dialogue: 1,0:05:27.09,0:05:28.38,Default,,0,0,0,,{\b1}[Scarlet sighs]{\b0}
+Dialogue: 1,0:05:31.13,0:05:32.59,Default,,0,0,0,,{\b1}[SCARLET] My goodness.{\b0}
+Dialogue: 1,0:05:32.63,0:05:35.89,Default,,0,0,0,,{\b1}Now you've made your mistress\Nattend to you.{\b0}
+Dialogue: 1,0:05:35.93,0:05:39.26,Default,,0,0,0,,{\b1}Still, you served\Nme well today.{\b0}
+Dialogue: 1,0:05:39.31,0:05:41.27,Default,,0,0,0,,{\b1}Let's return\Nto the inn and rest.{\b0}
+Dialogue: 1,0:05:43.31,0:05:44.94,Default,,0,0,0,,{\b1}-[door opens]\N-Huh?{\b0}
+Dialogue: 1,0:05:45.19,0:05:46.40,Default,,0,0,0,,{\b1}How'd it go?{\b0}
+Dialogue: 1,0:05:47.77,0:05:49.19,Default,,0,0,0,,{\b1}Quite well, I'd say.{\b0}
+Dialogue: 1,0:05:49.57,0:05:52.03,Default,,0,0,0,,{\b1}You resolved the matter\Nwithout breaking his nose?{\b0}
+Dialogue: 1,0:05:52.07,0:05:53.45,Default,,0,0,0,,{\b1}I'm impressed!{\b0}
+Dialogue: 1,0:05:54.61,0:05:57.49,Default,,0,0,0,,{\b1}I wish I could have seen\Nsuch a rare sight for myself,{\b0}
+Dialogue: 1,0:05:57.70,0:05:59.54,Default,,0,0,0,,{\b1}but a prince\Ncan't be seen interacting{\b0}
+Dialogue: 1,0:05:59.58,0:06:02.50,Default,,0,0,0,,{\b1}with slave traders.\NWell done, both of you.{\b0}
+Dialogue: 1,0:06:02.87,0:06:05.25,Default,,0,0,0,,{\b1}-[soft snoring]\N-[SCARLET] It was nothing.{\b0}
+Dialogue: 1,0:06:08.25,0:06:09.50,Default,,0,0,0,,{\b1}[JULIUS] You're leaving?{\b0}
+Dialogue: 1,0:06:09.55,0:06:11.88,Default,,0,0,0,,{\b1}A lady requires a bit\Nof fresh air.{\b0}
+Dialogue: 1,0:06:12.38,0:06:13.63,Default,,0,0,0,,{\b1}[JULIUS] What a coincidence!{\b0}
+Dialogue: 1,0:06:13.68,0:06:17.43,Default,,0,0,0,,{\b1}I was just preparing\Nto step outside myself.{\b0}
+Dialogue: 1,0:06:17.47,0:06:19.22,Default,,0,0,0,,{\b1}[indistinct street chatter]{\b0}
+Dialogue: 1,0:06:24.77,0:06:25.85,Default,,0,0,0,,{\b1}[Scarlet grunts]{\b0}
+Dialogue: 1,0:06:26.86,0:06:28.94,Default,,0,0,0,,{\b1}Must you follow me all day?{\b0}
+Dialogue: 1,0:06:28.98,0:06:30.27,Default,,0,0,0,,{\b1}Why? Am I bothering you?{\b0}
+Dialogue: 1,0:06:30.32,0:06:32.24,Default,,0,0,0,,{\b1}I just have a quick errand\Nto run down this street.{\b0}
+Dialogue: 1,0:06:32.28,0:06:33.53,Default,,0,0,0,,{\b1}-[Scarlet grunts]\N-Oh!{\b0}
+Dialogue: 1,0:06:33.57,0:06:35.70,Default,,0,0,0,,{\b1}You there! The beauty\Nwith the silver hair!{\b0}
+Dialogue: 1,0:06:36.07,0:06:38.78,Default,,0,0,0,,{\b1}We've got delicious,\Nfresh apple pies for sale!{\b0}
+Dialogue: 1,0:06:39.16,0:06:40.91,Default,,0,0,0,,{\b1}I'll tell you what.\NYou buy a pie,{\b0}
+Dialogue: 1,0:06:40.95,0:06:44.58,Default,,0,0,0,,{\b1}I'll throw in an apple for free.\NSweet deal for a sweet lady!{\b0}
+Dialogue: 1,0:06:44.62,0:06:46.41,Default,,0,0,0,,{\b1}[JULIUS] I'd like two pies,\Nplease.{\b0}
+Dialogue: 1,0:06:46.46,0:06:48.25,Default,,0,0,0,,{\b1}And two free apples,\Nif I'm worthy.{\b0}
+Dialogue: 1,0:06:48.29,0:06:50.59,Default,,0,0,0,,{\b1}-[MAN] They're yours!\N-[Scarlet grunts]{\b0}
+Dialogue: 1,0:06:53.17,0:06:55.76,Default,,0,0,0,,{\b1}[MAN TWO] Today only\Ngot a stunning mythril necklace{\b0}
+Dialogue: 1,0:06:55.80,0:06:58.14,Default,,0,0,0,,{\b1}-for ten silver.\N-[JULIUS] You call this mithril?{\b0}
+Dialogue: 1,0:06:58.18,0:06:59.30,Default,,0,0,0,,{\b1}You'd be lucky to get two!{\b0}
+Dialogue: 1,0:06:59.60,0:07:02.14,Default,,0,0,0,,{\b1}[WOMAN] I see a resentful\Nwoman spirit stalking you.{\b0}
+Dialogue: 1,0:07:02.18,0:07:03.77,Default,,0,0,0,,{\b1}[JULIUS]\NJust one resentful spirit?{\b0}
+Dialogue: 1,0:07:03.81,0:07:05.60,Default,,0,0,0,,{\b1}She can handle it, I assure you.{\b0}
+Dialogue: 1,0:07:05.64,0:07:07.64,Default,,0,0,0,,{\b1}[♪ jolly music playing]{\b0}
+Dialogue: 1,0:07:09.61,0:07:12.86,Default,,0,0,0,,{\b1}So tell me, my plainly-dressed,\Ngolden-haired lord.{\b0}
+Dialogue: 1,0:07:12.90,0:07:15.82,Default,,0,0,0,,{\b1}What is it, my plainly-dressed,\Nsilver-haired lady?{\b0}
+Dialogue: 1,0:07:15.86,0:07:18.32,Default,,0,0,0,,{\b1}Do you still have business\Nthis way?{\b0}
+Dialogue: 1,0:07:18.37,0:07:20.12,Default,,0,0,0,,{\b1}Oh, no. I made that up.{\b0}
+Dialogue: 1,0:07:20.16,0:07:21.37,Default,,0,0,0,,{\b1}You believed me?{\b0}
+Dialogue: 1,0:07:21.62,0:07:24.16,Default,,0,0,0,,{\b1}You're much more gullible\Nthan I thought, Miss Scarlet.{\b0}
+Dialogue: 1,0:07:27.50,0:07:29.46,Default,,0,0,0,,{\b1}-[SCARLET] Die.\N-[coughs]{\b0}
+Dialogue: 1,0:07:31.04,0:07:34.05,Default,,0,0,0,,{\b1}[SCARLET] I suppose\NI'll make my way back to--{\b0}
+Dialogue: 1,0:07:34.38,0:07:36.43,Default,,0,0,0,,{\b1}What is this?{\b0}
+Dialogue: 1,0:07:36.46,0:07:37.72,Default,,0,0,0,,{\b1}It's heaven!{\b0}
+Dialogue: 1,0:07:37.76,0:07:39.68,Default,,0,0,0,,{\b1}The taste of apples and honey{\b0}
+Dialogue: 1,0:07:39.72,0:07:42.56,Default,,0,0,0,,{\b1}have ignited\Nevery single tastebud.{\b0}
+Dialogue: 1,0:07:43.10,0:07:44.43,Default,,0,0,0,,{\b1}I'm sorry.{\b0}
+Dialogue: 1,0:07:44.47,0:07:46.27,Default,,0,0,0,,{\b1}That may have been a bit\Ntoo forward.{\b0}
+Dialogue: 1,0:07:46.39,0:07:50.15,Default,,0,0,0,,{\b1}Huh? Do you really think favor\Nis bought with a treat?{\b0}
+Dialogue: 1,0:07:51.32,0:07:53.94,Default,,0,0,0,,{\b1}[JULIUS] Here.\NYou can have my slice, too.{\b0}
+Dialogue: 1,0:07:56.24,0:07:57.53,Default,,0,0,0,,{\b1}[SCARLET] Very well.{\b0}
+Dialogue: 1,0:07:57.57,0:07:59.78,Default,,0,0,0,,{\b1}You are in my good graces\Nonce more.{\b0}
+Dialogue: 1,0:08:06.45,0:08:08.54,Default,,0,0,0,,{\b1}It would appear that you\Nare rather familiar{\b0}
+Dialogue: 1,0:08:08.58,0:08:09.62,Default,,0,0,0,,{\b1}with the city.{\b0}
+Dialogue: 1,0:08:09.67,0:08:11.88,Default,,0,0,0,,{\b1}I used to slip away\Nfrom the academy{\b0}
+Dialogue: 1,0:08:11.92,0:08:13.67,Default,,0,0,0,,{\b1}just to stretch my legs.{\b0}
+Dialogue: 1,0:08:13.71,0:08:15.76,Default,,0,0,0,,{\b1}[SCARLET] Strange way\Nto say "playing hooky."{\b0}
+Dialogue: 1,0:08:16.21,0:08:19.63,Default,,0,0,0,,{\b1}Tell me, what do you think\Nof the Merchants' quarter?{\b0}
+Dialogue: 1,0:08:19.68,0:08:21.34,Default,,0,0,0,,{\b1}Well. Let's see.{\b0}
+Dialogue: 1,0:08:21.39,0:08:23.72,Default,,0,0,0,,{\b1}Prince Kyle would often send me\Nto these streets{\b0}
+Dialogue: 1,0:08:23.76,0:08:25.06,Default,,0,0,0,,{\b1}to buy his lunches,{\b0}
+Dialogue: 1,0:08:25.10,0:08:27.64,Default,,0,0,0,,{\b1}but I never had the time\Nto take it in.{\b0}
+Dialogue: 1,0:08:27.98,0:08:29.31,Default,,0,0,0,,{\b1}Being here today,{\b0}
+Dialogue: 1,0:08:29.35,0:08:31.69,Default,,0,0,0,,{\b1}I see how alive it really is.{\b0}
+Dialogue: 1,0:08:31.73,0:08:33.90,Default,,0,0,0,,{\b1}-I quite enjoy it.\N-[people cheering]{\b0}
+Dialogue: 1,0:08:34.15,0:08:35.86,Default,,0,0,0,,{\b1}That's music to my ears!{\b0}
+Dialogue: 1,0:08:35.90,0:08:37.61,Default,,0,0,0,,{\b1}Every time I came here,{\b0}
+Dialogue: 1,0:08:37.65,0:08:39.82,Default,,0,0,0,,{\b1}I would stroll\Nby the purveyor of pies,{\b0}
+Dialogue: 1,0:08:39.86,0:08:42.03,Default,,0,0,0,,{\b1}dreaming of the day\NI could offer you one.{\b0}
+Dialogue: 1,0:08:42.32,0:08:43.91,Default,,0,0,0,,{\b1}[SCARLET] Has he been wanting\Nto show me around{\b0}
+Dialogue: 1,0:08:43.95,0:08:46.37,Default,,0,0,0,,{\b1}the Merchants' Quarter\Nfor that long?{\b0}
+Dialogue: 1,0:08:46.70,0:08:47.79,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:08:48.21,0:08:50.66,Default,,0,0,0,,{\b1}Had he simply admitted\Nhis intentions from the start,{\b0}
+Dialogue: 1,0:08:50.71,0:08:52.46,Default,,0,0,0,,{\b1}I wouldn't have been so unkind.{\b0}
+Dialogue: 1,0:08:53.04,0:08:54.38,Default,,0,0,0,,{\b1}Prince Julius,{\b0}
+Dialogue: 1,0:08:54.42,0:08:56.67,Default,,0,0,0,,{\b1}a contrarian,\Nthrough and through.{\b0}
+Dialogue: 1,0:08:58.30,0:08:59.72,Default,,0,0,0,,{\b1}[JULIUS] All my life,{\b0}
+Dialogue: 1,0:08:59.76,0:09:03.30,Default,,0,0,0,,{\b1}boredom's been the bane\Nof my existence.{\b0}
+Dialogue: 1,0:09:03.35,0:09:06.39,Default,,0,0,0,,{\b1}When I was young,\Nvery few things held my interest{\b0}
+Dialogue: 1,0:09:06.43,0:09:07.89,Default,,0,0,0,,{\b1}or even caught my attention,{\b0}
+Dialogue: 1,0:09:07.93,0:09:11.98,Default,,0,0,0,,{\b1}unless they\Nwere especially twisted or ugly.{\b0}
+Dialogue: 1,0:09:12.02,0:09:15.52,Default,,0,0,0,,{\b1}As the first prince,\NI was surrounded by sycophants.{\b0}
+Dialogue: 1,0:09:16.02,0:09:19.19,Default,,0,0,0,,{\b1}Their only aim\Nwas to curry favour and use me.{\b0}
+Dialogue: 1,0:09:21.40,0:09:22.53,Default,,0,0,0,,{\b1}But then...{\b0}
+Dialogue: 1,0:09:22.57,0:09:24.78,Default,,0,0,0,,{\b1}[♪ classical music playing]{\b0}
+Dialogue: 1,0:09:31.58,0:09:34.54,Default,,0,0,0,,{\b1}[inaudible chatter]{\b0}
+Dialogue: 1,0:09:39.51,0:09:41.26,Default,,0,0,0,,{\b1}[footsteps]{\b0}
+Dialogue: 1,0:09:42.63,0:09:44.59,Default,,0,0,0,,{\b1}[JULIUS] If the second prince\Nfrightens you,{\b0}
+Dialogue: 1,0:09:44.64,0:09:46.68,Default,,0,0,0,,{\b1}you could simply tell my father.{\b0}
+Dialogue: 1,0:09:46.72,0:09:49.01,Default,,0,0,0,,{\b1}You don't have to suffer\Nin silence.{\b0}
+Dialogue: 1,0:09:52.48,0:09:55.11,Default,,0,0,0,,{\b1}Adorable that you\Nthink I'm frightened of him.{\b0}
+Dialogue: 1,0:09:57.31,0:09:59.57,Default,,0,0,0,,{\b1}You're quite the jokester,\Naren't you?{\b0}
+Dialogue: 1,0:10:00.32,0:10:01.40,Default,,0,0,0,,{\b1}[Julius gasps]{\b0}
+Dialogue: 1,0:10:06.12,0:10:09.03,Default,,0,0,0,,{\b1}When we met,\NI was forever changed.{\b0}
+Dialogue: 1,0:10:09.08,0:10:11.50,Default,,0,0,0,,{\b1}I beg your pardon?{\b0}
+Dialogue: 1,0:10:11.54,0:10:13.33,Default,,0,0,0,,{\b1}[JULIUS] Most\Nof what our world has to offer{\b0}
+Dialogue: 1,0:10:13.37,0:10:14.66,Default,,0,0,0,,{\b1}still bores me.{\b0}
+Dialogue: 1,0:10:15.62,0:10:16.96,Default,,0,0,0,,{\b1}So if I can,{\b0}
+Dialogue: 1,0:10:17.13,0:10:19.88,Default,,0,0,0,,{\b1}I'll nurture the small corner\Nof the world I call home.{\b0}
+Dialogue: 1,0:10:19.92,0:10:21.76,Default,,0,0,0,,{\b1}Fill it\Nwith all the wonderful things{\b0}
+Dialogue: 1,0:10:21.80,0:10:23.13,Default,,0,0,0,,{\b1}that interest me most.{\b0}
+Dialogue: 1,0:10:24.43,0:10:27.39,Default,,0,0,0,,{\b1}And right now,\Nthe most interesting thing,{\b0}
+Dialogue: 1,0:10:28.18,0:10:29.76,Default,,0,0,0,,{\b1}Miss Scarlet...{\b0}
+Dialogue: 1,0:10:31.14,0:10:32.52,Default,,0,0,0,,{\b1}it's you, love.{\b0}
+Dialogue: 1,0:10:38.40,0:10:39.65,Default,,0,0,0,,{\b1}[gasps softly]{\b0}
+Dialogue: 1,0:10:42.49,0:10:44.45,Default,,0,0,0,,{\b1}It's not lost on me.{\b0}
+Dialogue: 1,0:10:44.49,0:10:46.15,Default,,0,0,0,,{\b1}I'm well aware\Nthese aren't the feelings{\b0}
+Dialogue: 1,0:10:46.20,0:10:48.20,Default,,0,0,0,,{\b1}of love\Nin the traditional sense.{\b0}
+Dialogue: 1,0:10:48.99,0:10:51.87,Default,,0,0,0,,{\b1}But I will say one thing.{\b0}
+Dialogue: 1,0:10:52.70,0:10:53.87,Default,,0,0,0,,{\b1}Scarlet,{\b0}
+Dialogue: 1,0:10:53.91,0:10:57.66,Default,,0,0,0,,{\b1}you enrapture\Nmy every waking thought.{\b0}
+Dialogue: 1,0:10:57.71,0:10:59.34,Default,,0,0,0,,{\b1}You're special to me,{\b0}
+Dialogue: 1,0:10:59.38,0:11:01.88,Default,,0,0,0,,{\b1}more than anything\Nin this world.{\b0}
+Dialogue: 1,0:11:03.13,0:11:04.76,Default,,0,0,0,,{\b1}[insects chirping]{\b0}
+Dialogue: 1,0:11:05.67,0:11:07.64,Default,,0,0,0,,{\b1}[indistinct street chatter]{\b0}
+Dialogue: 1,0:11:10.80,0:11:11.97,Default,,0,0,0,,{\b1}[Scarlet sighs]{\b0}
+Dialogue: 1,0:11:17.52,0:11:19.44,Default,,0,0,0,,{\b1}[SCARLET] Why must you do this?{\b0}
+Dialogue: 1,0:11:19.48,0:11:22.23,Default,,0,0,0,,{\b1}Is leading me on\Njust another one of your games?{\b0}
+Dialogue: 1,0:11:27.28,0:11:28.74,Default,,0,0,0,,{\b1}[birds chirping]{\b0}
+Dialogue: 1,0:11:28.78,0:11:30.03,Default,,0,0,0,,{\b1}[SCARLET] As promised,{\b0}
+Dialogue: 1,0:11:30.07,0:11:32.58,Default,,0,0,0,,{\b1}I offer you my family's slave.{\b0}
+Dialogue: 1,0:11:32.62,0:11:33.87,Default,,0,0,0,,{\b1}In exchange,{\b0}
+Dialogue: 1,0:11:33.95,0:11:36.41,Default,,0,0,0,,{\b1}I ask that you honor your end\Nof the agreement.{\b0}
+Dialogue: 1,0:11:36.66,0:11:38.33,Default,,0,0,0,,{\b1}Yes, I'd be happy to!{\b0}
+Dialogue: 1,0:11:38.83,0:11:41.21,Default,,0,0,0,,{\b1}But I must ask you\Na small favor first.{\b0}
+Dialogue: 1,0:11:41.25,0:11:43.04,Default,,0,0,0,,{\b1}Before I honor our agreement,{\b0}
+Dialogue: 1,0:11:43.09,0:11:44.42,Default,,0,0,0,,{\b1}I'd like to confirm\Nthat your slave{\b0}
+Dialogue: 1,0:11:44.46,0:11:47.38,Default,,0,0,0,,{\b1}is actually a beastkin\Nand not a mere counterfeit.{\b0}
+Dialogue: 1,0:11:47.42,0:11:49.55,Default,,0,0,0,,{\b1}Have I done something\Nto offend you?{\b0}
+Dialogue: 1,0:11:49.59,0:11:51.89,Default,,0,0,0,,{\b1}[ZATHARIN] No, ma'am,\Nnothing of the sort.{\b0}
+Dialogue: 1,0:11:52.26,0:11:54.64,Default,,0,0,0,,{\b1}But can you blame me\Nfor being careful?{\b0}
+Dialogue: 1,0:11:54.68,0:11:56.77,Default,,0,0,0,,{\b1}It's not without precedent\Nfor wicked imps{\b0}
+Dialogue: 1,0:11:56.81,0:11:58.89,Default,,0,0,0,,{\b1}to dress their slaves\Nas a rare breed{\b0}
+Dialogue: 1,0:11:58.94,0:12:00.52,Default,,0,0,0,,{\b1}to fetch a high price.{\b0}
+Dialogue: 1,0:12:00.77,0:12:02.61,Default,,0,0,0,,{\b1}[SCARLET] Oh,\NI'll show you, wicked!{\b0}
+Dialogue: 1,0:12:03.02,0:12:05.69,Default,,0,0,0,,{\b1}Go on. Transform for the man.{\b0}
+Dialogue: 1,0:12:05.73,0:12:06.78,Default,,0,0,0,,{\b1}Yes, ma'am.{\b0}
+Dialogue: 1,0:12:06.82,0:12:08.99,Default,,0,0,0,,{\b1}[♪ suspenseful music playing]{\b0}
+Dialogue: 1,0:12:14.62,0:12:17.46,Default,,0,0,0,,{\b1}Oh! Magnificent!{\b0}
+Dialogue: 1,0:12:17.50,0:12:19.29,Default,,0,0,0,,{\b1}This adorable little lad{\b0}
+Dialogue: 1,0:12:19.33,0:12:21.92,Default,,0,0,0,,{\b1}will be the crown jewel\Nof the auction!{\b0}
+Dialogue: 1,0:12:22.29,0:12:24.54,Default,,0,0,0,,{\b1}I'm glad to see you've come\Nto your senses.{\b0}
+Dialogue: 1,0:12:24.59,0:12:26.13,Default,,0,0,0,,{\b1}-[door opens]\N-[SCARLET] Hmm?{\b0}
+Dialogue: 1,0:12:32.80,0:12:33.97,Default,,0,0,0,,{\b1}[MAN] Master.{\b0}
+Dialogue: 1,0:12:34.68,0:12:35.81,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:12:36.22,0:12:39.60,Default,,0,0,0,,{\b1}Is this silver-haired girl\Nthe slave we're taking in today?{\b0}
+Dialogue: 1,0:12:41.39,0:12:43.65,Default,,0,0,0,,{\b1}[ZATHARIN] Certainly not,\NDonovan.{\b0}
+Dialogue: 1,0:12:43.69,0:12:46.23,Default,,0,0,0,,{\b1}This young lady\Nis a valued customer.{\b0}
+Dialogue: 1,0:12:46.27,0:12:47.36,Default,,0,0,0,,{\b1}Really?{\b0}
+Dialogue: 1,0:12:47.40,0:12:48.44,Default,,0,0,0,,{\b1}That's a shame.{\b0}
+Dialogue: 1,0:12:48.61,0:12:50.95,Default,,0,0,0,,{\b1}[SCARLET] Half human,\Nhalf magic beast.{\b0}
+Dialogue: 1,0:12:50.99,0:12:52.74,Default,,0,0,0,,{\b1}A lycanthrope, perhaps?{\b0}
+Dialogue: 1,0:12:52.78,0:12:54.28,Default,,0,0,0,,{\b1}[ZATHARIN] I do apologize.{\b0}
+Dialogue: 1,0:12:54.33,0:12:57.25,Default,,0,0,0,,{\b1}Even for a slave,\Nhe's perpetually ill-tempered{\b0}
+Dialogue: 1,0:12:57.29,0:12:58.50,Default,,0,0,0,,{\b1}and aggressive.{\b0}
+Dialogue: 1,0:12:58.54,0:12:59.91,Default,,0,0,0,,{\b1}[DONOVAN] If it's not her,{\b0}
+Dialogue: 1,0:12:59.96,0:13:02.13,Default,,0,0,0,,{\b1}-is it this beastkin here?\N-[ZATHARIN] Yes.{\b0}
+Dialogue: 1,0:13:02.42,0:13:06.59,Default,,0,0,0,,{\b1}He will fetch a fortune for us.\NSo, do handle him with care.{\b0}
+Dialogue: 1,0:13:06.63,0:13:09.47,Default,,0,0,0,,{\b1}[chuckles] I'm gonna handle him\Nhowever the hell I want.{\b0}
+Dialogue: 1,0:13:09.51,0:13:11.76,Default,,0,0,0,,{\b1}Beastkin can just regenerate!{\b0}
+Dialogue: 1,0:13:13.18,0:13:14.64,Default,,0,0,0,,{\b1}[Nanaka moans]{\b0}
+Dialogue: 1,0:13:16.22,0:13:17.97,Default,,0,0,0,,{\b1}Come here, you mutt!{\b0}
+Dialogue: 1,0:13:18.01,0:13:19.56,Default,,0,0,0,,{\b1}[Nanaka grunts]{\b0}
+Dialogue: 1,0:13:19.85,0:13:22.27,Default,,0,0,0,,{\b1}Huh. Come on!\NDo what you're told,{\b0}
+Dialogue: 1,0:13:22.31,0:13:23.56,Default,,0,0,0,,{\b1}you little mongrel!{\b0}
+Dialogue: 1,0:13:26.98,0:13:28.23,Default,,0,0,0,,{\b1}[SCARLET] It seems you\Nhave got a pet{\b0}
+Dialogue: 1,0:13:28.27,0:13:29.40,Default,,0,0,0,,{\b1}that isn't housebroken{\b0}
+Dialogue: 1,0:13:29.44,0:13:31.65,Default,,0,0,0,,{\b1}and is in dire need\Nof real discipline.{\b0}
+Dialogue: 1,0:13:31.70,0:13:32.82,Default,,0,0,0,,{\b1}[DONOVAN] Huh?{\b0}
+Dialogue: 1,0:13:33.15,0:13:35.53,Default,,0,0,0,,{\b1}[SCARLET] If it's simply\Ntoo stupid to train,{\b0}
+Dialogue: 1,0:13:35.58,0:13:37.83,Default,,0,0,0,,{\b1}I'll be sure\Nto administer proper punishment{\b0}
+Dialogue: 1,0:13:37.87,0:13:38.87,Default,,0,0,0,,{\b1}on your behalf.{\b0}
+Dialogue: 1,0:13:38.91,0:13:40.96,Default,,0,0,0,,{\b1}[Donovan grunts]\NYou watch your mouth{\b0}
+Dialogue: 1,0:13:41.00,0:13:43.75,Default,,0,0,0,,{\b1}or I'll rip you to shreds,\Nyou stupid bitch!{\b0}
+Dialogue: 1,0:13:43.79,0:13:45.29,Default,,0,0,0,,{\b1}[ZATHARIN] Careful, milady.{\b0}
+Dialogue: 1,0:13:45.34,0:13:47.34,Default,,0,0,0,,{\b1}I wouldn't provoke him\Nif I were you.{\b0}
+Dialogue: 1,0:13:47.92,0:13:50.21,Default,,0,0,0,,{\b1}The man\Nis a former A-rank adventurer.{\b0}
+Dialogue: 1,0:13:50.26,0:13:51.72,Default,,0,0,0,,{\b1}So unless\Nyou're a knight captain{\b0}
+Dialogue: 1,0:13:51.76,0:13:53.88,Default,,0,0,0,,{\b1}of the king's forces,\NI would strongly advise{\b0}
+Dialogue: 1,0:13:53.93,0:13:56.26,Default,,0,0,0,,{\b1}against any\Nfurther provocations.{\b0}
+Dialogue: 1,0:13:56.55,0:13:58.26,Default,,0,0,0,,{\b1}Is that supposed to frighten me?{\b0}
+Dialogue: 1,0:13:58.31,0:14:00.06,Default,,0,0,0,,{\b1}[ZATHARIN] No, my dear!\N[giggles]{\b0}
+Dialogue: 1,0:14:00.10,0:14:02.31,Default,,0,0,0,,{\b1}I'm just looking out\Nfor your safety.{\b0}
+Dialogue: 1,0:14:02.35,0:14:04.77,Default,,0,0,0,,{\b1}[DONOVAN] You're far too late\Nfor that, Master.{\b0}
+Dialogue: 1,0:14:05.06,0:14:07.94,Default,,0,0,0,,{\b1}You think I'd let that slide\N'cause she's a customer?{\b0}
+Dialogue: 1,0:14:07.98,0:14:10.99,Default,,0,0,0,,{\b1}Or 'cause she's a woman?{\b0}
+Dialogue: 1,0:14:11.03,0:14:14.99,Default,,0,0,0,,{\b1}You're nothing but a bitch\Nand you're pissing me off!{\b0}
+Dialogue: 1,0:14:15.57,0:14:16.62,Default,,0,0,0,,{\b1}Huh?{\b0}
+Dialogue: 1,0:14:16.66,0:14:18.20,Default,,0,0,0,,{\b1}[effort grunts]{\b0}
+Dialogue: 1,0:14:23.16,0:14:25.00,Default,,0,0,0,,{\b1}My word, Donovan!{\b0}
+Dialogue: 1,0:14:25.04,0:14:27.04,Default,,0,0,0,,{\b1}-Is this a joke?\N-[DONOVAN] No, it's not!{\b0}
+Dialogue: 1,0:14:27.08,0:14:29.04,Default,,0,0,0,,{\b1}I'm pulling as hard as I can!{\b0}
+Dialogue: 1,0:14:29.09,0:14:31.21,Default,,0,0,0,,{\b1}-What's going on here?\N-[SCARLET] Lord Zatharin.{\b0}
+Dialogue: 1,0:14:31.26,0:14:32.30,Default,,0,0,0,,{\b1}Might I ask,{\b0}
+Dialogue: 1,0:14:32.34,0:14:33.76,Default,,0,0,0,,{\b1}will your untrained pup here{\b0}
+Dialogue: 1,0:14:33.80,0:14:36.14,Default,,0,0,0,,{\b1}be put up for auction\Nalongside Nanaka?{\b0}
+Dialogue: 1,0:14:36.51,0:14:38.55,Default,,0,0,0,,{\b1}No, ma'am.\NHe's my personal bodyguard{\b0}
+Dialogue: 1,0:14:38.60,0:14:41.43,Default,,0,0,0,,{\b1}and responsible for training\Nthe other slaves as well.{\b0}
+Dialogue: 1,0:14:41.68,0:14:42.85,Default,,0,0,0,,{\b1}Oh, is that right?{\b0}
+Dialogue: 1,0:14:42.89,0:14:44.98,Default,,0,0,0,,{\b1}Then I shan't hesitate\Nto thrash his ass.{\b0}
+Dialogue: 1,0:14:45.02,0:14:47.14,Default,,0,0,0,,{\b1}Thrash his ass?{\b0}
+Dialogue: 1,0:14:47.19,0:14:48.40,Default,,0,0,0,,{\b1}[lash]{\b0}
+Dialogue: 1,0:14:48.90,0:14:50.48,Default,,0,0,0,,{\b1}[♪ comical music playing]{\b0}
+Dialogue: 1,0:14:50.94,0:14:52.07,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:14:53.99,0:14:55.61,Default,,0,0,0,,{\b1}[grunts in pain]{\b0}
+Dialogue: 1,0:14:57.53,0:14:59.33,Default,,0,0,0,,{\b1}[exclaims]{\b0}
+Dialogue: 1,0:15:00.28,0:15:01.99,Default,,0,0,0,,{\b1}[Zatharin gasps]{\b0}
+Dialogue: 1,0:15:02.03,0:15:03.12,Default,,0,0,0,,{\b1}Goodness!{\b0}
+Dialogue: 1,0:15:03.83,0:15:05.46,Default,,0,0,0,,{\b1}Well, then.{\b0}
+Dialogue: 1,0:15:05.50,0:15:07.08,Default,,0,0,0,,{\b1}Discipline complete.{\b0}
+Dialogue: 1,0:15:09.84,0:15:11.13,Default,,0,0,0,,{\b1}[Nanaka moans]{\b0}
+Dialogue: 1,0:15:13.80,0:15:15.13,Default,,0,0,0,,{\b1}Poor little thing.{\b0}
+Dialogue: 1,0:15:15.17,0:15:16.63,Default,,0,0,0,,{\b1}Did he hurt you?{\b0}
+Dialogue: 1,0:15:19.68,0:15:21.76,Default,,0,0,0,,{\b1}Blow, gentle wind.{\b0}
+Dialogue: 1,0:15:22.10,0:15:24.73,Default,,0,0,0,,{\b1}Embrace him and heal his wounds.{\b0}
+Dialogue: 1,0:15:30.40,0:15:31.57,Default,,0,0,0,,{\b1}[Nanaka moans]{\b0}
+Dialogue: 1,0:15:32.77,0:15:34.94,Default,,0,0,0,,{\b1}[SCARLET] I'll be back\Nto get you soon.{\b0}
+Dialogue: 1,0:15:34.99,0:15:35.99,Default,,0,0,0,,{\b1}Please bear with it{\b0}
+Dialogue: 1,0:15:36.03,0:15:37.90,Default,,0,0,0,,{\b1}for just a little while,\Nmy friend.{\b0}
+Dialogue: 1,0:15:37.95,0:15:39.07,Default,,0,0,0,,{\b1}[barks]{\b0}
+Dialogue: 1,0:15:39.62,0:15:41.78,Default,,0,0,0,,{\b1}Now, regarding the payment{\b0}
+Dialogue: 1,0:15:41.83,0:15:43.87,Default,,0,0,0,,{\b1}-for your broken window.\N-[Zatharin gasps]{\b0}
+Dialogue: 1,0:15:43.91,0:15:45.50,Default,,0,0,0,,{\b1}Oh, don't be silly, ma'am.{\b0}
+Dialogue: 1,0:15:45.54,0:15:47.58,Default,,0,0,0,,{\b1}I should be thanking you,\Nin fact.{\b0}
+Dialogue: 1,0:15:47.62,0:15:50.08,Default,,0,0,0,,{\b1}I always struggle\Nto discipline Donovan properly.{\b0}
+Dialogue: 1,0:15:50.13,0:15:52.29,Default,,0,0,0,,{\b1}But it seems that you,\Nwell, don't.{\b0}
+Dialogue: 1,0:15:52.34,0:15:54.21,Default,,0,0,0,,{\b1}[giggles] I promise no harm{\b0}
+Dialogue: 1,0:15:54.26,0:15:56.17,Default,,0,0,0,,{\b1}shall come\Nto your precious merchandise.{\b0}
+Dialogue: 1,0:15:56.22,0:15:57.34,Default,,0,0,0,,{\b1}Oh that's right!{\b0}
+Dialogue: 1,0:15:57.59,0:15:59.18,Default,,0,0,0,,{\b1}Why don't we go over the details\Nof the starting time{\b0}
+Dialogue: 1,0:15:59.22,0:16:00.80,Default,,0,0,0,,{\b1}of the auction and where?{\b0}
+Dialogue: 1,0:16:02.64,0:16:04.35,Default,,0,0,0,,{\b1}[indistinct street chatter]{\b0}
+Dialogue: 1,0:16:05.10,0:16:07.10,Default,,0,0,0,,{\b1}[horse neighs and snorts]{\b0}
+Dialogue: 1,0:16:07.14,0:16:09.44,Default,,0,0,0,,{\b1}Oh, I know this carriage.{\b0}
+Dialogue: 1,0:16:13.44,0:16:14.82,Default,,0,0,0,,{\b1}[LEONARDO] Well, well,{\b0}
+Dialogue: 1,0:16:14.86,0:16:16.44,Default,,0,0,0,,{\b1}I've found you at last!{\b0}
+Dialogue: 1,0:16:18.32,0:16:19.90,Default,,0,0,0,,{\b1}Scarlet!{\b0}
+Dialogue: 1,0:16:20.28,0:16:21.57,Default,,0,0,0,,{\b1}We're going back to the palace,{\b0}
+Dialogue: 1,0:16:21.62,0:16:23.37,Default,,0,0,0,,{\b1}where you\Nwill tell me everything.{\b0}
+Dialogue: 1,0:16:25.16,0:16:27.37,Default,,0,0,0,,{\b1}[SCARLET] That good\Nfor nothing clown.{\b0}
+Dialogue: 1,0:16:29.91,0:16:31.58,Default,,0,0,0,,{\b1}[Leonardo gulps]{\b0}
+Dialogue: 1,0:16:32.63,0:16:33.67,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:16:34.21,0:16:36.88,Default,,0,0,0,,{\b1}You're both trying to send me\Nto an early grave, aren't you?{\b0}
+Dialogue: 1,0:16:36.92,0:16:38.22,Default,,0,0,0,,{\b1}Have you gone mad?{\b0}
+Dialogue: 1,0:16:39.59,0:16:41.47,Default,,0,0,0,,{\b1}Leo, take a deep breath.{\b0}
+Dialogue: 1,0:16:41.93,0:16:43.30,Default,,0,0,0,,{\b1}It may please you to know{\b0}
+Dialogue: 1,0:16:43.35,0:16:44.68,Default,,0,0,0,,{\b1}that we've tracked down\Nthe location{\b0}
+Dialogue: 1,0:16:44.72,0:16:46.85,Default,,0,0,0,,{\b1}of the slave auction.\NAll is well!{\b0}
+Dialogue: 1,0:16:47.22,0:16:49.10,Default,,0,0,0,,{\b1}But you still put yourself\Nat great risk{\b0}
+Dialogue: 1,0:16:49.14,0:16:50.35,Default,,0,0,0,,{\b1}to obtain this information!{\b0}
+Dialogue: 1,0:16:50.39,0:16:52.10,Default,,0,0,0,,{\b1}What if something\Nhad happened to you?{\b0}
+Dialogue: 1,0:16:52.14,0:16:53.73,Default,,0,0,0,,{\b1}Have you no idea how important{\b0}
+Dialogue: 1,0:16:53.77,0:16:56.07,Default,,0,0,0,,{\b1}you are to this kingdom\Nand its people?{\b0}
+Dialogue: 1,0:16:56.36,0:16:58.07,Default,,0,0,0,,{\b1}Leo is right, Prince Julius.{\b0}
+Dialogue: 1,0:16:58.11,0:17:00.15,Default,,0,0,0,,{\b1}-Think about what you've done.\N-[Leonardo grunts]{\b0}
+Dialogue: 1,0:17:00.82,0:17:01.87,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:17:02.49,0:17:04.95,Default,,0,0,0,,{\b1}And you are important\Nto me, sister.{\b0}
+Dialogue: 1,0:17:04.99,0:17:08.12,Default,,0,0,0,,{\b1}If something happened to you,\NI couldn't bear it.{\b0}
+Dialogue: 1,0:17:08.66,0:17:10.16,Default,,0,0,0,,{\b1}Oh, Leo.{\b0}
+Dialogue: 1,0:17:10.75,0:17:12.21,Default,,0,0,0,,{\b1}[LEONARDO] Though I'm sure\Nit can't get worse{\b0}
+Dialogue: 1,0:17:12.25,0:17:14.08,Default,,0,0,0,,{\b1}than an innocent young maiden\Nbeing branded{\b0}
+Dialogue: 1,0:17:14.13,0:17:15.38,Default,,0,0,0,,{\b1}with countless,\Nhellacious nicknames!{\b0}
+Dialogue: 1,0:17:17.05,0:17:18.96,Default,,0,0,0,,{\b1}So, Leo,\Nhow's your investigation{\b0}
+Dialogue: 1,0:17:19.01,0:17:20.55,Default,,0,0,0,,{\b1}coming along?{\b0}
+Dialogue: 1,0:17:20.59,0:17:21.80,Default,,0,0,0,,{\b1}Well, sir.{\b0}
+Dialogue: 1,0:17:22.13,0:17:23.51,Default,,0,0,0,,{\b1}According to my agents,{\b0}
+Dialogue: 1,0:17:23.55,0:17:25.89,Default,,0,0,0,,{\b1}Godwin himself\Nis hosting the auction.{\b0}
+Dialogue: 1,0:17:26.18,0:17:27.31,Default,,0,0,0,,{\b1}Of course he is.{\b0}
+Dialogue: 1,0:17:27.52,0:17:29.43,Default,,0,0,0,,{\b1}I've heard the auction\Nwill be in just two nights.{\b0}
+Dialogue: 1,0:17:29.47,0:17:31.98,Default,,0,0,0,,{\b1}In two nights?\NWe need to prepare at once!{\b0}
+Dialogue: 1,0:17:32.02,0:17:33.94,Default,,0,0,0,,{\b1}I'll write up an outline,\Npick out personnel,{\b0}
+Dialogue: 1,0:17:33.98,0:17:36.36,Default,,0,0,0,,{\b1}choose their placement,\Nrequest all supplies.{\b0}
+Dialogue: 1,0:17:36.40,0:17:37.53,Default,,0,0,0,,{\b1}What now?{\b0}
+Dialogue: 1,0:17:37.57,0:17:39.82,Default,,0,0,0,,{\b1}You can't take your eyes off me,\Ncan you?{\b0}
+Dialogue: 1,0:17:39.86,0:17:41.61,Default,,0,0,0,,{\b1}-Is it because you want more?\N-[SCARLET] Huh?{\b0}
+Dialogue: 1,0:17:42.99,0:17:46.24,Default,,0,0,0,,{\b1}Well, as you can see,\NI have no more apple pie today.{\b0}
+Dialogue: 1,0:17:46.83,0:17:49.79,Default,,0,0,0,,{\b1}But if you'd like,\NI could send a servant for some.{\b0}
+Dialogue: 1,0:17:50.25,0:17:52.79,Default,,0,0,0,,{\b1}[SCARLET] I am a glutton\Nfor fisticuffs, not for food.{\b0}
+Dialogue: 1,0:17:53.21,0:17:55.21,Default,,0,0,0,,{\b1}[LEONARDO] Prince Julius,\Nwe need to begin preparing{\b0}
+Dialogue: 1,0:17:55.25,0:17:56.92,Default,,0,0,0,,{\b1}for the slave auction\Nimmediately.{\b0}
+Dialogue: 1,0:17:57.50,0:18:00.84,Default,,0,0,0,,{\b1}Scarlet, you should return home\Nfor the night. Understood?{\b0}
+Dialogue: 1,0:18:01.26,0:18:02.84,Default,,0,0,0,,{\b1}Understood, and I refuse.{\b0}
+Dialogue: 1,0:18:02.88,0:18:04.76,Default,,0,0,0,,{\b1}Good. Wait, what?{\b0}
+Dialogue: 1,0:18:05.34,0:18:07.43,Default,,0,0,0,,{\b1}That's the one thing\NI cannot do.{\b0}
+Dialogue: 1,0:18:07.81,0:18:10.02,Default,,0,0,0,,{\b1}Why must you be so insistent?{\b0}
+Dialogue: 1,0:18:10.06,0:18:11.81,Default,,0,0,0,,{\b1}Because you want to hit Godwin?{\b0}
+Dialogue: 1,0:18:12.31,0:18:14.27,Default,,0,0,0,,{\b1}[SCARLET] From the time\Nmy engagement to Prince Kyle{\b0}
+Dialogue: 1,0:18:14.31,0:18:15.90,Default,,0,0,0,,{\b1}was terminated to now,{\b0}
+Dialogue: 1,0:18:15.94,0:18:18.32,Default,,0,0,0,,{\b1}I've gone through many changes.{\b0}
+Dialogue: 1,0:18:18.36,0:18:20.03,Default,,0,0,0,,{\b1}I've taken the muzzle off.{\b0}
+Dialogue: 1,0:18:20.07,0:18:22.15,Default,,0,0,0,,{\b1}The Mad Dog Noblewoman is back.{\b0}
+Dialogue: 1,0:18:22.19,0:18:24.57,Default,,0,0,0,,{\b1}Free to sink her canines\Ninto countless nobles{\b0}
+Dialogue: 1,0:18:24.61,0:18:25.91,Default,,0,0,0,,{\b1}and gnaw on their bones.{\b0}
+Dialogue: 1,0:18:26.03,0:18:27.24,Default,,0,0,0,,{\b1}[LEONARDO] Wait. This\Nsounds like it's been happening{\b0}
+Dialogue: 1,0:18:27.28,0:18:29.49,Default,,0,0,0,,{\b1}frequently. This\Nhas been happening frequently?{\b0}
+Dialogue: 1,0:18:29.79,0:18:32.16,Default,,0,0,0,,{\b1}[SCARLET] I've met all sorts\Nof people on this path.{\b0}
+Dialogue: 1,0:18:32.20,0:18:33.41,Default,,0,0,0,,{\b1}Those who were enslaved{\b0}
+Dialogue: 1,0:18:33.50,0:18:35.79,Default,,0,0,0,,{\b1}and forced to carry out\Ntheir master's orders.{\b0}
+Dialogue: 1,0:18:36.04,0:18:39.63,Default,,0,0,0,,{\b1}Children who must beg for scraps\Nof bread in the streets.{\b0}
+Dialogue: 1,0:18:39.67,0:18:42.01,Default,,0,0,0,,{\b1}Remorseless nobles\Nwho commit any crime{\b0}
+Dialogue: 1,0:18:42.05,0:18:44.34,Default,,0,0,0,,{\b1}they deem necessary\Nto line their pockets.{\b0}
+Dialogue: 1,0:18:44.38,0:18:46.64,Default,,0,0,0,,{\b1}Even a trifling,\Ngolden-haired lord{\b0}
+Dialogue: 1,0:18:46.68,0:18:49.35,Default,,0,0,0,,{\b1}whose sole purpose in life\Nis to annoy me to death.{\b0}
+Dialogue: 1,0:18:49.39,0:18:52.31,Default,,0,0,0,,{\b1}Huh! That last one\Nsounds quite familiar.{\b0}
+Dialogue: 1,0:18:52.35,0:18:53.56,Default,,0,0,0,,{\b1}Since I was young,{\b0}
+Dialogue: 1,0:18:53.60,0:18:56.27,Default,,0,0,0,,{\b1}a question has lived\Nin my head, unanswered.{\b0}
+Dialogue: 1,0:18:56.31,0:18:57.81,Default,,0,0,0,,{\b1}In a world like ours,{\b0}
+Dialogue: 1,0:18:57.86,0:18:59.90,Default,,0,0,0,,{\b1}why must the good\Namong us suffer,{\b0}
+Dialogue: 1,0:18:59.94,0:19:03.07,Default,,0,0,0,,{\b1}while the wicked and depraved\Nprosper indefinitely?{\b0}
+Dialogue: 1,0:19:03.90,0:19:06.86,Default,,0,0,0,,{\b1}Those who willfully trample\Non the weak are cunning.{\b0}
+Dialogue: 1,0:19:06.90,0:19:09.78,Default,,0,0,0,,{\b1}They're too wily\Nto punish by normal means.{\b0}
+Dialogue: 1,0:19:09.83,0:19:12.33,Default,,0,0,0,,{\b1}Prime Minister Godwin\Nand his insidious ilk{\b0}
+Dialogue: 1,0:19:12.37,0:19:15.08,Default,,0,0,0,,{\b1}are the epitome of all I decry.{\b0}
+Dialogue: 1,0:19:15.12,0:19:16.29,Default,,0,0,0,,{\b1}Oh, Scarlet!{\b0}
+Dialogue: 1,0:19:16.33,0:19:18.25,Default,,0,0,0,,{\b1}[SCARLET] I was raised\Nin a walled garden.{\b0}
+Dialogue: 1,0:19:18.29,0:19:21.59,Default,,0,0,0,,{\b1}I know very little of the world\Noutside my curated facade.{\b0}
+Dialogue: 1,0:19:22.05,0:19:24.76,Default,,0,0,0,,{\b1}But there is one thing\NI'm quite certain of.{\b0}
+Dialogue: 1,0:19:25.46,0:19:26.97,Default,,0,0,0,,{\b1}And that is...{\b0}
+Dialogue: 1,0:19:28.76,0:19:30.30,Default,,0,0,0,,{\b1}of all the faces,{\b0}
+Dialogue: 1,0:19:30.35,0:19:33.31,Default,,0,0,0,,{\b1}there are none I love bloodying\Nand mangling more than fat,{\b0}
+Dialogue: 1,0:19:33.35,0:19:34.77,Default,,0,0,0,,{\b1}greedy, noble ones!{\b0}
+Dialogue: 1,0:19:35.02,0:19:37.14,Default,,0,0,0,,{\b1}Must all your monologues end\Nwith violence?{\b0}
+Dialogue: 1,0:19:37.18,0:19:38.52,Default,,0,0,0,,{\b1}[Julius laughs]{\b0}
+Dialogue: 1,0:19:38.69,0:19:42.53,Default,,0,0,0,,{\b1}But if anybody is allowed\Nto punch out the aristocracy,{\b0}
+Dialogue: 1,0:19:42.57,0:19:46.24,Default,,0,0,0,,{\b1}surely it's the daughter\Nof a duke like me, right?{\b0}
+Dialogue: 1,0:19:46.28,0:19:47.82,Default,,0,0,0,,{\b1}[JULIUS]\NShe makes a valid point.{\b0}
+Dialogue: 1,0:19:47.86,0:19:49.62,Default,,0,0,0,,{\b1}Oh, so now you're agreeing\Nwith her?{\b0}
+Dialogue: 1,0:19:49.66,0:19:51.33,Default,,0,0,0,,{\b1}It was one thing\Nwhen she was a child.{\b0}
+Dialogue: 1,0:19:51.37,0:19:52.74,Default,,0,0,0,,{\b1}But if a 17-year-old woman{\b0}
+Dialogue: 1,0:19:52.79,0:19:55.04,Default,,0,0,0,,{\b1}biffs and pows her way\Nthrough the upper echelons{\b0}
+Dialogue: 1,0:19:55.08,0:19:56.37,Default,,0,0,0,,{\b1}of society, it will sully{\b0}
+Dialogue: 1,0:19:56.41,0:19:58.12,Default,,0,0,0,,{\b1}your house's pristine\Nreputation!{\b0}
+Dialogue: 1,0:19:58.62,0:20:00.00,Default,,0,0,0,,{\b1}Could you repeat that?{\b0}
+Dialogue: 1,0:20:00.04,0:20:02.09,Default,,0,0,0,,{\b1}You offered\Na rather charming euphemism.{\b0}
+Dialogue: 1,0:20:02.13,0:20:05.84,Default,,0,0,0,,{\b1}Something about biffs and pows\NI believe it was. [chuckles]{\b0}
+Dialogue: 1,0:20:05.88,0:20:08.76,Default,,0,0,0,,{\b1}Yes, you could do better,\Nhonestly.{\b0}
+Dialogue: 1,0:20:08.80,0:20:11.68,Default,,0,0,0,,{\b1}Can't you think of something\Na "biff" more powerful, Leo?{\b0}
+Dialogue: 1,0:20:11.72,0:20:14.60,Default,,0,0,0,,{\b1}[LEONARDO] My choice of words\Nis not the issue!{\b0}
+Dialogue: 1,0:20:14.97,0:20:16.18,Default,,0,0,0,,{\b1}Besides that,{\b0}
+Dialogue: 1,0:20:16.22,0:20:18.14,Default,,0,0,0,,{\b1}the nobles\Naren't the only problem.{\b0}
+Dialogue: 1,0:20:18.18,0:20:20.06,Default,,0,0,0,,{\b1}Someone else\Nmay be involved here.{\b0}
+Dialogue: 1,0:20:20.39,0:20:21.86,Default,,0,0,0,,{\b1}My agents have informed me.{\b0}
+Dialogue: 1,0:20:21.90,0:20:23.73,Default,,0,0,0,,{\b1}Godwin may have ties\Nto Vankish.{\b0}
+Dialogue: 1,0:20:23.77,0:20:25.69,Default,,0,0,0,,{\b1}[both gasp]{\b0}
+Dialogue: 1,0:20:25.73,0:20:28.07,Default,,0,0,0,,{\b1}[SCARLET] The Vankish Empire.{\b0}
+Dialogue: 1,0:20:28.11,0:20:29.82,Default,,0,0,0,,{\b1}For the last 300 years,{\b0}
+Dialogue: 1,0:20:29.86,0:20:33.03,Default,,0,0,0,,{\b1}its border with Pallistan\Nhas seen countless skirmishes.{\b0}
+Dialogue: 1,0:20:33.53,0:20:35.04,Default,,0,0,0,,{\b1}They're a militaristic empire,{\b0}
+Dialogue: 1,0:20:35.08,0:20:37.58,Default,,0,0,0,,{\b1}governed\Nby skilled dragon riders.{\b0}
+Dialogue: 1,0:20:38.54,0:20:40.50,Default,,0,0,0,,{\b1}After the last peace talks,{\b0}
+Dialogue: 1,0:20:40.54,0:20:43.21,Default,,0,0,0,,{\b1}I thought we'd established\Nrelatively friendly relations{\b0}
+Dialogue: 1,0:20:43.25,0:20:45.21,Default,,0,0,0,,{\b1}with our neighbours\Nacross the border.{\b0}
+Dialogue: 1,0:20:45.88,0:20:48.09,Default,,0,0,0,,{\b1}[LEONARDO] We're currently\Nporing over our intelligence,{\b0}
+Dialogue: 1,0:20:48.46,0:20:50.72,Default,,0,0,0,,{\b1}but it seems like Godwin\Nwas in contact{\b0}
+Dialogue: 1,0:20:50.76,0:20:54.35,Default,,0,0,0,,{\b1}with someone rather important\Nfrom the Vankish Aerial Core,{\b0}
+Dialogue: 1,0:20:54.39,0:20:57.72,Default,,0,0,0,,{\b1}their assault squadron,\Nthe Redsky Dragoons.{\b0}
+Dialogue: 1,0:20:58.02,0:20:59.47,Default,,0,0,0,,{\b1}[crow caws]{\b0}
+Dialogue: 1,0:21:00.10,0:21:02.48,Default,,0,0,0,,{\b1}[GODWIN] Scarlet El Vandimion!{\b0}
+Dialogue: 1,0:21:02.52,0:21:04.02,Default,,0,0,0,,{\b1}She turned\Nthe second prince's ball{\b0}
+Dialogue: 1,0:21:04.07,0:21:06.53,Default,,0,0,0,,{\b1}into a bloodbath,\Ndestroyed our plans{\b0}
+Dialogue: 1,0:21:06.57,0:21:08.69,Default,,0,0,0,,{\b1}and my assassin\Nfailed to kill her!{\b0}
+Dialogue: 1,0:21:09.19,0:21:12.45,Default,,0,0,0,,{\b1}So now I've enlisted you\Nto finish the job.{\b0}
+Dialogue: 1,0:21:12.49,0:21:14.66,Default,,0,0,0,,{\b1}[♪ tense music playing]{\b0}
+Dialogue: 1,0:21:20.08,0:21:21.62,Default,,0,0,0,,{\b1}Who does that common soldier{\b0}
+Dialogue: 1,0:21:21.66,0:21:23.63,Default,,0,0,0,,{\b1}think he is speaking\Nto me like that?{\b0}
+Dialogue: 1,0:21:23.67,0:21:26.42,Default,,0,0,0,,{\b1}[TERENEZZA] Now, now.\NNo need to be so cross.{\b0}
+Dialogue: 1,0:21:26.46,0:21:28.92,Default,,0,0,0,,{\b1}-I have something to show you.\N-[GODWIN] Hmm?{\b0}
+Dialogue: 1,0:21:29.34,0:21:32.97,Default,,0,0,0,,{\b1}[TERENEZZA] A divine gift\Nfrom the Goddess Palmia.{\b0}
+Dialogue: 1,0:21:33.01,0:21:35.51,Default,,0,0,0,,{\b1}I already have one\Nof her magic items.{\b0}
+Dialogue: 1,0:21:35.55,0:21:37.97,Default,,0,0,0,,{\b1}I keep this pendant\Naround my neck at all times!{\b0}
+Dialogue: 1,0:21:38.02,0:21:39.85,Default,,0,0,0,,{\b1}Why would a piece\Nof lacquered brass{\b0}
+Dialogue: 1,0:21:39.89,0:21:42.31,Default,,0,0,0,,{\b1}be more valuable to me\Nthan this sacred talis--?{\b0}
+Dialogue: 1,0:21:43.19,0:21:44.86,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:21:45.69,0:21:46.69,Default,,0,0,0,,{\b1}[breathes shakily]{\b0}
+Dialogue: 1,0:21:46.90,0:21:48.44,Default,,0,0,0,,{\b1}[TERENEZZA]\NBecause this "lacquered brass"{\b0}
+Dialogue: 1,0:21:48.48,0:21:50.28,Default,,0,0,0,,{\b1}can take the life\Nof even your most{\b0}
+Dialogue: 1,0:21:50.32,0:21:51.57,Default,,0,0,0,,{\b1}fearsome enemies.{\b0}
+Dialogue: 1,0:21:52.40,0:21:53.78,Default,,0,0,0,,{\b1}If they get in your way,{\b0}
+Dialogue: 1,0:21:53.82,0:21:56.24,Default,,0,0,0,,{\b1}feel free to use it\Nwithout mercy.{\b0}
+Dialogue: 1,0:21:57.29,0:21:58.54,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:22:00.25,0:22:03.00,Default,,0,0,0,,{\b1}[♪ closing theme song playing]{\b0}
+
+ 
